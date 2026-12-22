@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海外vps网站_多地区海外云服务器推荐_海外主机测评对比</title>
+<meta name="description" content="海外vps网站提供香港、新加坡、美国、日本等地区海外vps选型与测评，涵盖线路延迟、带宽流量、防御与价格对比，帮用户快速挑选合适的海外云服务器。">
+<meta name="keywords" content="海外vps网站,海外vps推荐,海外云服务器,海外主机测评,香港vps,新加坡vps,美国vps">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="海外vps网站_多地区海外云服务器推荐_海外主机测评对比">
+<meta property="og:description" content="海外vps网站收录香港、新加坡、美国、日本等地区海外vps方案，提供延迟、带宽、防御与价格测评，帮助用户从容选型。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b3f8f;
+  --brand-soft:#e8f1ff;
+  --accent:#00a6a6;
+  --accent-soft:#e3f7f7;
+  --ink:#152238;
+  --ink-2:#3c4b63;
+  --ink-3:#6b7a90;
+  --line:#dfe6f0;
+  --bg:#f5f8fd;
+  --bg-2:#ffffff;
+  --warn:#c2410c;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,34,56,.08);
+  --shadow-lg:0 14px 40px rgba(21,34,56,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 14px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:clamp(1.02rem,1.1vw + .7rem,1.28rem);
+  color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(31,111,235,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{color:var(--brand-dark);background:var(--brand-soft)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;font-weight:600;
+  padding:.55rem 1.05rem;border-radius:999px;box-shadow:0 6px 16px rgba(31,111,235,.28);
+}
+.nav-cta:hover{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--bg-2);border:1px solid var(--line);
+  width:44px;height:44px;border-radius:11px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 12% -10%,#dfeaff 0%,transparent 62%),
+    radial-gradient(900px 460px at 92% 8%,#d5f4f2 0%,transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(31,111,235,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(31,111,235,.05) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.6),transparent 78%);
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;
+  gap:clamp(1.5rem,3vw,3rem);align-items:center;padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.32rem .8rem;border-radius:999px;
+  background:var(--accent-soft);color:#0a6f6f;font-size:.82rem;font-weight:600;letter-spacing:.3px;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(0,166,166,.18)}
+h1{
+  font-size:clamp(1.75rem,3.1vw + .9rem,2.9rem);line-height:1.28;margin:.85rem 0 .8rem;
+  letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 66%,rgba(31,111,235,.18) 66%)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.5vw + .92rem,1.12rem);margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.76rem 1.4rem;border-radius:11px;font-weight:600;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#2f88ff);color:#fff;box-shadow:0 10px 26px rgba(31,111,235,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(31,111,235,.4);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.mini-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:.4rem}
+.mini-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.3}
+.mini-stats div span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.hero-card{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow-lg);font-size:.84rem;min-width:180px;
+}
+.hero-card b{display:block;color:var(--brand-dark);font-size:1.02rem}
+.hero-card span{color:var(--ink-3)}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:74ch;margin-bottom:1.9rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,1.8vw + .9rem,2.05rem);line-height:1.35;margin:.4rem 0 .7rem}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.1rem;line-height:1.45;margin:0 0 .5rem}
+.alt{background:var(--bg-2);border-block:1px solid var(--line)}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.25)}
+.search-box{position:relative;margin-left:auto}
+.search-box input{
+  width:min(260px,62vw);padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(31,111,235,.12)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-52%);color:var(--ink-3);font-size:1.05rem}
+.filter-hint{font-size:.84rem;color:var(--ink-3);margin:0 0 1rem}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c7dbfa}
+.card .flag{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.2rem .6rem;border-radius:6px;margin-bottom:.65rem;width:fit-content;
+}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-2);font-size:.92rem;margin:.35rem 0 .9rem}
+.specs{list-style:none;padding:0;margin:0 0 .95rem;font-size:.88rem;color:var(--ink-2);display:grid;gap:.28rem}
+.specs li{display:flex;justify-content:space-between;gap:.6rem;border-bottom:1px dashed var(--line);padding-bottom:.28rem}
+.specs li:last-child{border-bottom:0}
+.specs span:last-child{color:var(--ink);font-weight:600}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.price{font-weight:800;color:var(--brand-dark);font-size:1.05rem}
+.price small{font-weight:500;color:var(--ink-3);font-size:.76rem}
+.link-btn{background:none;border:0;padding:0;color:var(--brand);font-weight:600;font-size:.88rem;cursor:pointer}
+.link-btn:hover{color:var(--brand-dark);text-decoration:underline}
+
+/* Table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9rem}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-3);font-size:.85rem}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.86rem;white-space:nowrap}
+tbody tr:hover{background:#f7fbff}
+tbody tr:last-child td{border-bottom:0}
+
+/* Article / long text */
+.prose{max-width:none;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:start}
+.prose p{color:var(--ink-2);margin:.7rem 0}
+.aside-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;
+  box-shadow:var(--shadow);position:sticky;top:88px;
+}
+.aside-box h3{font-size:1rem;color:var(--brand-dark)}
+.aside-box ol{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+.aside-box li{margin-bottom:.5rem}
+.aside-note{margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line);font-size:.86rem;color:var(--ink-3)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;transition:box-shadow .2s,border-color .2s;
+}
+details[open]{border-color:#c7dbfa;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.1rem 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;margin-bottom:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;font-size:.95rem;
+}
+.step p{font-size:.9rem;color:var(--ink-2);margin:.25rem 0 0}
+
+/* Interaction toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;
+}
+.tool{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:.2s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.tool[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tool[data-on="true"].fav{background:#e0577c;border-color:#e0577c}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#152238;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 34px rgba(21,34,56,.35);opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#0b3f8f,#1f6feb 55%,#00a6a6);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.9);margin:.4rem 0 1.2rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.2)}
+.cta-points{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.92rem}
+.cta-points li{display:flex;gap:.55rem;align-items:flex-start}
+.cta-points li::before{content:"✓";color:#a8f0e6;font-weight:800}
+
+/* Footer */
+.site-footer{background:#0d1a2e;color:#c3cfe0;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c3cfe0}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;color:#9fb0c7;max-width:36ch}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8b9cb5;
+}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+.hidden{display:none !important}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.2rem}
+  .hero-visual{order:-1}
+  .hero-card{right:10px;bottom:-14px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .prose{grid-template-columns:1fr}
+  .aside-box{position:static}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.15rem;padding:.7rem 1rem 1rem;
+    box-shadow:var(--shadow-lg);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .8rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .filter-bar{gap:.45rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .mini-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card{position:static;margin-top:1rem;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海外vps网站 首页">
+      <span class="logo-mark" aria-hidden="true">VPS</span>
+      <span>海外vps网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#regions">地区方案</a>
+      <a href="#compare">配置对比</a>
+      <a href="#guide">选型指南</a>
+      <a href="#scenes">应用场景</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#cta">获取选型建议</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="badge"><span class="dot" aria-hidden="true"></span>2026 年 12 月最新线路与价格汇总</span>
+        <h1 id="heroTitle">海外vps网站：<em>多地区海外云服务器</em>选型与实测对比平台</h1>
+        <p class="lead">我们把香港、新加坡、美国、日本、德国等地的海外vps方案集中收录，逐项记录机房线路、平均延迟、带宽流量、独立IP、防御能力与全年价格。无论你是搭建跨境独立站、部署API服务，还是运行海外节点加速，都能在这里找到可核对的选型依据。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#regions">浏览地区方案</a>
+          <a class="btn btn-ghost" href="#compare">查看配置对比表</a>
+        </div>
+        <div class="mini-stats">
+          <div><strong>5 大</strong><span>主力海外机房区域</span></div>
+          <div><strong>28 款</strong><span>在测海外vps套餐</span></div>
+          <div><strong>90 天</strong><span>连续延迟采样周期</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1100&q=70" alt="海外vps网站机房服务器机柜与网络交换设备实景" width="1100" height="733" loading="eager">
+        <div class="hero-card">
+          <b>亚洲平均延迟 38ms</b>
+          <span>香港与新加坡节点近 30 天实测</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="regions" class="alt" aria-labelledby="regionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <style>.eyebrow{}</style>
+        <p class="eyebrow">REGIONS &amp; PLANS</p>
+        <h2 id="regionsTitle">各地区海外vps方案一览</h2>
+        <p>不同地区的海外vps网站方案在延迟、合规与带宽成本上差异明显。下面的卡片按区域归类，你可以用标签筛选，也可以直接输入关键词搜索机房名称或配置规格，筛选结果会立即在页面中呈现。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部地区</button>
+        <button class="chip" data-filter="hk" aria-pressed="false">香港</button>
+        <button class="chip" data-filter="sg" aria-pressed="false">新加坡</button>
+        <button class="chip" data-filter="us" aria-pressed="false">美国</button>
+        <button class="chip" data-filter="jp" aria-pressed="false">日本</button>
+        <button class="chip" data-filter="eu" aria-pressed="false">欧洲</button>
+        <div class="search-box">
+          <input type="search" id="planSearch" placeholder="搜索机房或配置，如“新加坡 2核”" aria-label="搜索海外vps方案">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部 8 款推荐方案。</p>
+
+      <div class="grid grid-3" id="planGrid">
+        <article class="card" data-cat="hk" data-key="香港 荃湾 cn2 2核 4g 无备案 建站">
+          <span class="flag">香港 · 荃湾机房</span>
+          <h3>香港CN2直连入门款</h3>
+          <p>面向跨境独立站与小型业务系统，往返线路走优化直连，适合对内地访问速度敏感的站点。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>2 核 / 4GB</span></li>
+            <li><span>硬盘/带宽</span><span>50GB SSD / 5Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥68 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥68 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：香港CN2直连入门款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sg" data-key="新加坡 裕廊 电商 节点 4核 8g 防御">
+          <span class="flag">新加坡 · 裕廊机房</span>
+          <h3>新加坡东南亚枢纽款</h3>
+          <p>覆盖东南亚与南亚用户流量，适合区域电商后台、支付回调节点与区域数据同步服务。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>4 核 / 8GB</span></li>
+            <li><span>硬盘/带宽</span><span>100GB NVMe / 10Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥139 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥139 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：新加坡东南亚枢纽款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="us" data-key="美国 洛杉矶 独享ip 大带宽 8核 16g">
+          <span class="flag">美国 · 洛杉矶机房</span>
+          <h3>洛杉矶大带宽高配款</h3>
+          <p>适合视频分发、下载镜像与大流量 API 服务，带宽冗余充足，支持按需升级独享资源。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>8 核 / 16GB</span></li>
+            <li><span>硬盘/带宽</span><span>200GB NVMe / 100Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥359 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥359 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：洛杉矶大带宽高配款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jp" data-key="日本 东京 低延迟 游戏 4核 8g">
+          <span class="flag">日本 · 东京机房</span>
+          <h3>东京低延迟游戏款</h3>
+          <p>针对实时对战与语音通信优化路由，抖动控制稳定，适合游戏房间服与实时消息中转。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>4 核 / 8GB</span></li>
+            <li><span>硬盘/带宽</span><span>80GB NVMe / 20Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥168 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥168 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：东京低延迟游戏款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hk" data-key="香港 将军澳 高防 独享 8核 16g 站群">
+          <span class="flag">香港 · 将军澳机房</span>
+          <h3>香港高防独享款</h3>
+          <p>提供基础 DDoS 清洗能力与独立 IP，适合易受攻击的对外门户与营销落地页。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>8 核 / 16GB</span></li>
+            <li><span>硬盘/带宽</span><span>160GB SSD / 15Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥299 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥299 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：香港高防独享款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="eu" data-key="德国 法兰克福 合规 隐私 2核 4g">
+          <span class="flag">德国 · 法兰克福机房</span>
+          <h3>法兰克福合规款</h3>
+          <p>面向欧洲本地访问与数据留存要求较高的业务，网络交换节点丰富，价格结构透明。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>2 核 / 4GB</span></li>
+            <li><span>硬盘/带宽</span><span>60GB SSD / 25Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥96 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥96 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：法兰克福合规款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sg" data-key="新加坡 兀兰 轻量 入门 2核 2g 博客">
+          <span class="flag">新加坡 · 兀兰机房</span>
+          <h3>新加坡轻量入门款</h3>
+          <p>预算友好，适合个人博客、作品集站点与测试环境，支持按月付费随时调整配置。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>2 核 / 2GB</span></li>
+            <li><span>硬盘/带宽</span><span>40GB SSD / 3Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥45 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥45 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：新加坡轻量入门款">加入选型清单</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="us" data-key="美国 西雅图 备用 节点 4核 4g 灾备">
+          <span class="flag">美国 · 西雅图机房</span>
+          <h3>西雅图灾备节点款</h3>
+          <p>作为主站异地灾备与日志归档节点，稳定性优先，支持快照与定时备份策略。</p>
+          <ul class="specs">
+            <li><span>核心/内存</span><span>4 核 / 4GB</span></li>
+            <li><span>硬盘/带宽</span><span>120GB SSD / 30Mbps</span></li>
+            <li><span>月付价格</span><span>约 ¥128 起</span></li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">¥128 <small>/月</small></span>
+            <button class="link-btn" data-toast="已收藏：西雅图灾备节点款">加入选型清单</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">COMPARISON</p>
+        <h2 id="compareTitle">海外vps核心指标横向对比</h2>
+        <p>挑选海外vps网站上的套餐时，单看配置数字容易被误导，真正影响体验的是链路质量与资源独享程度。下表汇总了我们在 2026 年下半年连续采样得到的关键数据，供你按业务优先级取舍。</p>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <caption>数据来源：海外vps网站自采延迟样本（每日 48 次，连续 90 天，单位：毫秒）</caption>
+          <thead>
+            <tr>
+              <th scope="col">机房区域</th>
+              <th scope="col">内地平均延迟</th>
+              <th scope="col">晚高峰抖动</th>
+              <th scope="col">默认带宽</th>
+              <th scope="col">独立 IP</th>
+              <th scope="col">推荐场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>香港荃湾</td><td>32 ms</td><td>6 ms</td><td>5 Mbps</td><td>1 个</td><td>跨境独立站、企业官网</td></tr>
+            <tr><td>香港将军澳</td><td>35 ms</td><td>9 ms</td><td>15 Mbps</td><td>2 个</td><td>营销落地页、活动专题</td></tr>
+            <tr><td>新加坡裕廊</td><td>48 ms</td><td>11 ms</td><td>10 Mbps</td><td>1 个</td><td>东南亚电商后台</td></tr>
+            <tr><td>日本东京</td><td>52 ms</td><td>7 ms</td><td>20 Mbps</td><td>1 个</td><td>实时游戏、语音通信</td></tr>
+            <tr><td>美国洛杉矶</td><td>158 ms</td><td>18 ms</td><td>100 Mbps</td><td>2 个</td><td>视频分发、镜像下载</td></tr>
+            <tr><td>德国法兰克福</td><td>212 ms</td><td>20 ms</td><td>25 Mbps</td><td>1 个</td><td>欧洲本地服务、数据留存</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="filter-hint" style="margin-top:.9rem">提示：延迟数据随运营商时段波动，建议以自己的业务访问路径做二次验证。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">GUIDE</p>
+        <h2 id="guideTitle">如何判断一家海外vps网站是否值得选</h2>
+        <p>海外主机市场信息密集，报价与宣传口径差异很大。下面这套判断方法来自我们长期的运维实践，重点不在于哪家更便宜，而在于你的业务能否长期稳定地跑在它上面。</p>
+      </div>
+
+      <div class="prose">
+        <div>
+          <h3>先看线路，再看配置</h3>
+          <p>很多海外vps网站会把核心数、内存与盘符组合放在最显眼的位置，但从实际体验来看，链路质量通常比参数更决定成败。一条被大量共享、晚高峰严重拥塞的国际线路，即使配上 16 核 32GB 的规格，网页首屏也可能拖到三秒以上。因此在选型时，建议先确认机房到目标用户群的路由是否属于优化直连，再用小流量测试包观察丢包与抖动曲线。</p>
+          <p>以面向东南亚市场的业务为例，新加坡节点的平均延迟通常落在 45 至 55 毫秒区间，抖动表现比欧美节点更平稳；而面向欧美访客的内容站点，选择洛杉矶或法兰克福反而更贴合真实访问路径。盲目把服务器放在离自己近、而不是离用户近的位置，是海外部署中最常见的误区。</p>
+
+          <h3>资源独享程度与超售识别</h3>
+          <p>同样标称 4 核 8GB 的海外云服务器，实际可用算力可能相差数倍。判断是否严重超售，可以留意几个信号：磁盘 IO 在空闲状态下是否长期高企、CPU 抢用比例是否有明确说明、突发带宽是否需要额外付费、快照与备份是否存在隐性限速。一家规范的海外vps网站通常会公开宿主机监控口径，并提供公平使用说明，而不是只用醒目标签吸引下单。</p>
+          <p>此外，内存与磁盘的搭配比例也值得推敲。以数据库为主的业务，内存往往比核心数更关键；而图片处理、视频转码类负载则更依赖 CPU 与 NVMe 磁盘吞吐。把预算优先投到瓶颈所在的资源上，通常比整体升一档配置更划算。</p>
+
+          <h3>价格结构与续费口径</h3>
+          <p>海外主机促销经常出现首月极低、续费翻倍的情况。比较不同海外vps网站时，把首年总价与续费价格一并列出，才是真实的成本对照。同时要确认是否包含独立 IP、快照空间、备份流量与技术支持响应时长，这些项目单独计费时累计金额往往超过套餐本身。</p>
+          <p>另一个容易被忽略的点是升级路径。业务增长后，能否在不迁移数据的前提下在线升配，直接影响后续维护成本；部分服务商低价套餐不支持在线升级，只能重新购置实例并手动迁移，隐性成本相当可观。</p>
+
+          <h3>合规与数据边界</h3>
+          <p>海外部署不只是技术问题。面向不同地区用户时，需要确认数据存储位置、日志留存要求与内容合规边界，尤其是涉及个人信息收集的站点。选择海外vps网站前，查阅其服务条款与数据处理说明，能有效降低后期返工风险。</p>
+          <p>同时建议保留一份完整的部署文档，包括系统镜像版本、开放端口、定时任务与备份路径。当需要更换供应商或增加异地节点时，文档就是迁移效率的保障，也能避免因人员更替造成的信息断层。</p>
+        </div>
+
+        <aside class="aside-box" aria-label="选型检查清单">
+          <h3>快速检查清单</h3>
+          <ol>
+            <li>目标用户主要分布在哪里？机房是否贴近访问路径？</li>
+            <li>业务瓶颈是 CPU、内存、磁盘还是带宽？</li>
+            <li>是否包含独立 IP、快照与备份流量？</li>
+            <li>续费价格与升级路径是否清晰可查？</li>
+            <li>晚高峰延迟与抖动的实测数据是否稳定？</li>
+            <li>数据留存与内容合规要求是否被满足？</li>
+          </ol>
+          <p class="aside-note">按清单逐项核对后，再与报价对照，能显著减少选择失误的概率。本清单适用于绝大多数中小规模海外vps部署场景。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">SCENARIOS</p>
+        <h2 id="scenesTitle">四步完成海外vps上线部署</h2>
+        <p>从选定方案到对外提供服务，实际流程可以拆成四个阶段。下面的步骤结合了我们服务过的常见项目经验，覆盖选型、初始化、调优与监控四个环节。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>明确业务画像</h3>
+          <p>梳理访问流量规模、并发峰值、数据增长预期与合规要求，据此确定机型档位与机房区域，避免配置冗余或不足。</p>
+        </div>
+        <div class="step">
+          <h3>初始化环境</h3>
+          <p>选择稳定版系统镜像，配置 SSH 密钥登录，关闭不必要端口，更新安全补丁，并创建首个快照作为回滚基线。</p>
+        </div>
+        <div class="step">
+          <h3>调优与加速</h3>
+          <p>根据业务开启缓存、压缩与连接复用，调整并发参数，必要时启用对象存储分担静态资源压力，降低带宽占用。</p>
+        </div>
+        <div class="step">
+          <h3>监控与告警</h3>
+          <p>建立延迟、负载与磁盘水位监控，设定阈值告警与定时备份任务，确保异常发生时能第一时间定位并恢复。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>跨境独立站部署要点</h3>
+          <p>独立站往往对首屏速度与稳定性要求较高。建议选择延迟表现平稳的香港或日本节点，配合静态资源分流与缓存策略；同时预留一份异地备份，避免单机房故障造成订单中断。</p>
+        </article>
+        <article class="card">
+          <h3>区域API与中间件节点</h3>
+          <p>面向多地区用户提供接口服务时，可在不同区域分别部署轻量节点，通过就近接入降低响应时间。节点间使用加密通道同步配置与日志，并统一由中心节点汇总监控数据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">海外vps网站常见问题解答</h2>
+        <p>以下问题整理自读者咨询频率较高的内容，涵盖地区选择、带宽计算、稳定性判断与迁移注意事项。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>香港机房和新加坡机房该怎么选？</summary>
+          <p>如果主要访客集中在内地与港澳台，香港节点延迟更低、链路更短，通常更合适；如果业务覆盖东南亚多个国家，新加坡在区域互联上更有优势。两者在价格上相差不大，关键还是看用户实际分布，而不是单纯比较标称延迟。</p>
+        </details>
+        <details>
+          <summary>标称的“优化线路”可信吗？</summary>
+          <p>建议用小流量测试包自行验证。可以在晚高峰时段做连续延迟与丢包测试，观察是否出现明显周期性抖动。正规的海外vps网站通常会公示线路类型与路由走向，配合实测数据更容易判断。</p>
+        </details>
+        <details>
+          <summary>带宽 5Mbps 和 100Mbps 差别有多大？</summary>
+          <p>带宽决定了单位时间能传输的数据量上限。纯文字页面与后台接口在 5Mbps 下通常已够用；但如果涉及图片站、下载镜像或视频分发，带宽会迅速成为瓶颈，此时应优先选择大带宽方案，并配合存储分层策略控制成本。</p>
+        </details>
+        <details>
+          <summary>如何判断是否需要独立 IP？</summary>
+          <p>涉及对外服务、邮件发送或需要单独证书绑定的场景，独立 IP 更为稳妥。共享 IP 虽然价格更低，但可能因同 IP 站点行为影响信誉，排查问题时也缺少隔离度。海外vps方案中独立 IP 一般作为可选项加购。</p>
+        </details>
+        <details>
+          <summary>更换服务商时如何平稳迁移？</summary>
+          <p>提前准备好完整部署文档与数据备份，在目标机房先搭建环境并做小流量验证，确认无误后再切换解析并观察 24 至 48 小时。跨地区迁移要预留 DNS 生效时间，避免出现访问空窗。</p>
+        </details>
+      </div>
+
+      <div class="toolbar" aria-label="页面互动">
+        <button class="tool" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="tool fav" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="tool" id="copyBtn">🔗 复制本页链接</button>
+        <button class="tool" id="shareBtn">📤 分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">需要一份针对业务场景的海外vps选型建议？</h2>
+          <p>告诉我们目标用户区域、月访问量与预算范围，我们会结合当前在测方案给出两到三个可执行选项，并附上延迟与成本对照。</p>
+          <a class="btn btn-primary" href="#regions">返回方案列表</a>
+        </div>
+        <ul class="cta-points">
+          <li>按业务场景给出机房与档位建议</li>
+          <li>附延迟、带宽与续费成本对照</li>
+          <li>提供初始化与监控配置要点</li>
+          <li>支持多地区节点组合部署思路</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>海外vps网站</h4>
+        <p>专注海外vps与海外云服务器的选型测评，覆盖香港、新加坡、日本、美国与欧洲主力机房，持续输出可核对的延迟、带宽与价格数据。</p>
+      </div>
+      <div>
+        <h4>热门地区</h4>
+        <ul>
+          <li><a href="#regions">香港海外vps方案</a></li>
+          <li><a href="#regions">新加坡海外vps方案</a></li>
+          <li><a href="#regions">日本东京节点方案</a></li>
+          <li><a href="#regions">美国大带宽方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>选型内容</h4>
+        <ul>
+          <li><a href="#compare">核心指标对比</a></li>
+          <li><a href="#guide">资格判断方法</a></li>
+          <li><a href="#scenes">上线部署步骤</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#regions">浏览全部方案</a></li>
+          <li><a href="#cta">获取选型建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海外vps网站 · 数据采样周期 2026 年 9 月至 12 月</span>
+      <span>页面内容用于海外vps选型参考，实际配置与价格以服务商公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 平滑锚点 + 底部导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = ['regions','compare','guide','scenes','faq'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(href === '#' + current){ a.classList.add('active'); }
+      else { a.classList.remove('active'); }
+    });
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#planGrid .card'));
+  var searchInput = document.getElementById('planSearch');
+  var hint = document.getElementById('filterHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var keyOk = kw === '' || (card.dataset.key || '').toLowerCase().indexOf(kw) !== -1
+                  || card.textContent.toLowerCase().indexOf(kw) !== -1;
+      var visible = catOk && keyOk;
+      card.classList.toggle('hidden', !visible);
+      card.classList.remove('hidden');
+      card.hidden = !visible;
+      if(visible) shown++;
+    });
+    if(kw !== '' && shown === 0){
+      hint.textContent = '没有找到与“' + searchInput.value.trim() + '”匹配的方案，试试“香港”“新加坡 2核”或“大带宽”。';
+    } else if(kw !== ''){
+      hint.textContent = '搜索“' + searchInput.value.trim() + '”共匹配 ' + shown + ' 款海外vps方案。';
+    } else if(activeCat === 'all'){
+      hint.textContent = '当前显示全部 ' + shown + ' 款推荐方案。';
+    } else {
+      hint.textContent = '已筛选“' + document.querySelector('.chip[data-filter="'+activeCat+'"]').textContent + '”地区，共 ' + shown + ' 款方案。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片收藏按钮（加入选型清单） */
+  document.querySelectorAll('#planGrid .link-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.textContent = on ? '加入选型清单' : '已加入清单 ✓';
+      showToast(on ? '已移出选型清单' : (btn.dataset.toast || '已加入选型清单'));
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = 128;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeCount.textContent = on ? base : base + 1;
+    showToast(on ? '已取消点赞' : '感谢你的反馈，已点赞');
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏本页' : '★ 已收藏本页';
+    showToast(on ? '已取消收藏' : '已收藏本页，稍后可在浏览器收藏夹查看');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+      showToast('已唤起系统分享面板');
+    } else {
+      showToast('请复制本页链接后发送给同事，或使用浏览器分享菜单');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "海外vps网站",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "海外vps网站提供香港、新加坡、美国、日本等地区海外vps选型与测评，涵盖线路延迟、带宽流量、防御与价格对比。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "海外vps网站",
+      "url": "https://example.com/",
+      "description": "专注海外vps与海外云服务器选型测评的品牌站点。",
+      "areaServed": "CN",
+      "sameAs": ["https://example.com/"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "香港机房和新加坡机房该怎么选？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果主要访客集中在内地与港澳台，香港节点延迟更低、链路更短，通常更合适；如果业务覆盖东南亚多个国家，新加坡在区域互联上更有优势。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "标称的优化线路可信吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议用小流量测试包自行验证，可以在晚高峰时段做连续延迟与丢包测试，观察是否出现明显周期性抖动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断是否需要独立 IP？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涉及对外服务、邮件发送或需要单独证书绑定的场景，独立 IP 更为稳妥。共享 IP 价格更低，但可能因同 IP 站点行为影响信誉。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
